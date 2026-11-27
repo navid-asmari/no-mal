@@ -5,11 +5,18 @@
     "de": "15_kmh_de.txt",
     "en": "15_kmh_en.txt"
   },
+
   {
     "title": "Bahnhof",
     "artist": "Stubete Gäng",
     "de": "Bahnhof_de.txt",
     "en": "Bahnhof_en.txt"
+  },
+  {
+    "title": "Bodesee",
+    "artist": "Stubete Gäng",
+    "de": "Bodesee_de.txt",
+    "en": "Bodesee_en.txt"
   },
   {
     "title": "Bänk i d’Luft",
@@ -72,6 +79,12 @@
     "en": "Dunne_mit_de_Gaeng_en.txt"
   },
   {
+    "title": "Eifach so lah",
+    "artist": "Stubete Gäng",
+    "de": "Eifach_so_lah_de.txt",
+    "en": "Eifach_so_lah_en.txt"
+  },
+  {
     "title": "Frag de Heinz",
     "artist": "Stubete Gäng",
     "de": "Frag_de_Heinz_de.txt",
@@ -94,6 +107,12 @@
     "artist": "Stubete Gäng",
     "de": "Halblang_de.txt",
     "en": "Halblang_en.txt"
+  },
+  {
+    "title": "Heb de Schlitte",
+    "artist": "Stubete Gäng",
+    "de": "Heb_de_Schlitte_de.txt",
+    "en": "Heb_de_Schlitte_en.txt"
   },
   {
     "title": "Härz isch Trumpf",
