@@ -353,7 +353,7 @@
   },
   {
     "id": "gims",
-    "name": "Gims",
+    "name": "GIMS",
     "language": "Français",
     "lang": "fr",
     "songs": [
@@ -362,6 +362,20 @@
         "title": "Origami",
         "original": "Origami_fr.txt",
         "en": "Origami_en.txt"
+      }
+    ]
+  },
+  {
+    "id": "tootard",
+    "name": "TootArd",
+    "language": "Arabic",
+    "lang": "gsw",
+    "songs": [
+      {
+        "id": "Moonlight",
+        "title": "Moonlight",
+        "original": "Moonlight_ar.txt",
+        "en": "Moonlight_en.txt"
       }
     ]
   }
