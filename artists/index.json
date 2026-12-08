@@ -378,5 +378,19 @@
         "en": "Moonlight_en.txt"
       }
     ]
+  },
+  {
+    "id": "sezen-aksu",
+    "name": "Sezen Aksu",
+    "language": "Turkish",
+    "lang": "gsw",
+    "songs": [
+      {
+        "id": "Her_Seyi_Yak",
+        "title": "Her Şeyi Yak",
+        "original": "Her_Seyi_Yak_tr.txt",
+        "en": "Her_Seyi_Yak_en.txt"
+      }
+    ]
   }
 ]
