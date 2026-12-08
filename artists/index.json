@@ -356,6 +356,13 @@
     "name": "Gims",
     "language": "Français",
     "lang": "fr",
-    "songs": []
+    "songs": [
+      {
+        "id": "Origami",
+        "title": "Origami",
+        "original": "Origami_fr.txt",
+        "en": "Origami_en.txt"
+      }
+    ]
   }
 ]
