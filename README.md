@@ -29,6 +29,7 @@ Each song = two plain-text files in `artists/<artist>/songs/`:
 |---|---|
 | `<SongID>_de.txt` | Original lyrics (Swiss German) |
 | `<SongID>_fr.txt` | Original lyrics (French, e.g. Gims) |
+| `<SongID>_ar.txt` | Original lyrics (Arabic) |
 | `<SongID>_en.txt` | English translation |
 
 - `<SongID>` must be identical in both files, e.g. `Du_de.txt` + `Du_en.txt`.
@@ -107,6 +108,10 @@ Not even more than half as much
 1. Create `artists/<new-id>/artist.json` (copy an existing one, change name/language/lang/order).
 2. Create `artists/<new-id>/songs/` and add songs.
 3. Run the update script, commit, push.
+
+## Right-to-left languages (Arabic etc.)
+
+Set `"lang": "ar"` in the artist's `artist.json` (e.g. `"language": "العربية"`, `"lang": "ar"`). The site then shows that column right-to-left automatically. Same for Hebrew (`he`), Persian (`fa`), Urdu (`ur`). Nothing else to change.
 
 ## Local preview
 

@@ -18,6 +18,9 @@ let selectedId = null;   // current song id
 let requestNumber = 0;
 
 const enc = encodeURIComponent;
+// Right-to-left scripts: Arabic, Hebrew, Persian, Urdu
+const RTL_LANGS = ['ar', 'he', 'fa', 'ur'];
+const isRtl = lang => RTL_LANGS.includes((lang || '').split('-')[0]);
 
 function message(text, error = false) {
   view.replaceChildren();
@@ -81,6 +84,7 @@ function alignedLyrics(origText, enText, artist) {
     heading.textContent = label;
     heading.className = 'lyrics-column-heading';
     if (lang) heading.lang = lang;
+    if (isRtl(lang)) heading.dir = 'rtl';
     grid.append(heading);
   }
   const oLines = lyricsOnly(origText).split('\n');
@@ -90,6 +94,7 @@ function alignedLyrics(origText, enText, artist) {
       const cell = document.createElement('div');
       cell.className = 'lyric-line' + (!line.trim() ? ' stanza-gap' : '');
       if (lang) cell.lang = lang;
+      if (isRtl(lang)) cell.dir = 'rtl';
       cell.textContent = line || ' ';
       grid.append(cell);
     }
