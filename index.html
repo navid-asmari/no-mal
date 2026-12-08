@@ -3,26 +3,34 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Stubete Gäng — Song Lyrics</title>
+  <title>Nomal! — Song Lyrics</title>
   <link rel="stylesheet" href="style.css">
   <script src="app.js" defer></script>
 </head>
 <body>
   <main class="layout">
     <header class="site-header">
-      <h1>Stubete Gäng</h1>
-      <p>Swiss German lyrics and English translations</p>
+      <h1><a href="#/" class="home-link">Nomal!</a></h1>
+      <p id="subtitle">Song lyrics with English translations</p>
     </header>
-    <div class="columns">
-      <aside class="sidebar">
-        <label for="search">Songs</label>
-        <input id="search" type="search" placeholder="Search songs…" autocomplete="off">
-        <nav id="song-list" aria-label="Songs"><p class="muted">Loading songs…</p></nav>
-      </aside>
-      <section id="song-view" class="song-view" aria-live="polite">
-        <p class="muted">Choose a song from the list.</p>
-      </section>
-    </div>
+
+    <section id="home-view" hidden>
+      <div id="artist-grid" class="artist-grid"></div>
+    </section>
+
+    <section id="artist-view" hidden>
+      <a href="#/" class="back-link">← All artists</a>
+      <div class="columns">
+        <aside class="sidebar">
+          <label for="search">Songs</label>
+          <input id="search" type="search" placeholder="Search songs…" autocomplete="off">
+          <nav id="song-list" aria-label="Songs"></nav>
+        </aside>
+        <section id="song-view" class="song-view" aria-live="polite"></section>
+      </div>
+    </section>
+
+    <p id="status" class="muted">Loading…</p>
   </main>
 </body>
 </html>

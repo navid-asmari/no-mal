@@ -1,0 +1,354 @@
+[
+  {
+    "id": "stubete-gaeng",
+    "name": "Stubete Gäng",
+    "language": "Schwiizerdütsch",
+    "lang": "gsw",
+    "songs": [
+      {
+        "id": "15_kmh",
+        "title": "15 kmh",
+        "original": "15_kmh_de.txt",
+        "en": "15_kmh_en.txt"
+      },
+      {
+        "id": "Bahnhof",
+        "title": "Bahnhof",
+        "original": "Bahnhof_de.txt",
+        "en": "Bahnhof_en.txt"
+      },
+      {
+        "id": "Baenk_i_dLuft",
+        "title": "Bänk i d’Luft",
+        "original": "Baenk_i_dLuft_de.txt",
+        "en": "Baenk_i_dLuft_en.txt"
+      },
+      {
+        "id": "Bodesee",
+        "title": "Bodesee",
+        "original": "Bodesee_de.txt",
+        "en": "Bodesee_en.txt"
+      },
+      {
+        "id": "Chriesibaum",
+        "title": "Chriesibaum",
+        "original": "Chriesibaum_de.txt",
+        "en": "Chriesibaum_en.txt"
+      },
+      {
+        "id": "Danke_vielmal",
+        "title": "Danke vielmal",
+        "original": "Danke_vielmal_de.txt",
+        "en": "Danke_vielmal_en.txt"
+      },
+      {
+        "id": "De_Pizzaiolo",
+        "title": "De Pizzaiolo",
+        "original": "De_Pizzaiolo_de.txt",
+        "en": "De_Pizzaiolo_en.txt"
+      },
+      {
+        "id": "Dialaekt",
+        "title": "Dialäkt",
+        "original": "Dialaekt_de.txt",
+        "en": "Dialaekt_en.txt"
+      },
+      {
+        "id": "Die_mit_em_Oe",
+        "title": "Die mit em Ö",
+        "original": "Die_mit_em_Oe_de.txt",
+        "en": "Die_mit_em_Oe_en.txt"
+      },
+      {
+        "id": "Dini_Mueter",
+        "title": "Dini Mueter",
+        "original": "Dini_Mueter_de.txt",
+        "en": "Dini_Mueter_en.txt"
+      },
+      {
+        "id": "Dreamer",
+        "title": "Dreamer",
+        "original": "Dreamer_de.txt",
+        "en": "Dreamer_en.txt"
+      },
+      {
+        "id": "Du",
+        "title": "Du",
+        "original": "Du_de.txt",
+        "en": "Du_en.txt"
+      },
+      {
+        "id": "Dunne_mit_de_Gaeng",
+        "title": "Dunne mit de Gäng",
+        "original": "Dunne_mit_de_Gaeng_de.txt",
+        "en": "Dunne_mit_de_Gaeng_en.txt"
+      },
+      {
+        "id": "Eifach_so_lah",
+        "title": "Eifach so lah",
+        "original": "Eifach_so_lah_de.txt",
+        "en": "Eifach_so_lah_en.txt"
+      },
+      {
+        "id": "Faeschtzaelt",
+        "title": "Fäschtzält",
+        "original": "Faeschtzaelt_de.txt",
+        "en": "Faeschtzaelt_en.txt"
+      },
+      {
+        "id": "Frag_de_Heinz",
+        "title": "Frag de Heinz",
+        "original": "Frag_de_Heinz_de.txt",
+        "en": "Frag_de_Heinz_en.txt"
+      },
+      {
+        "id": "Goeschenen_Airolo",
+        "title": "Göschenen Airolo",
+        "original": "Goeschenen_Airolo_de.txt",
+        "en": "Goeschenen_Airolo_en.txt"
+      },
+      {
+        "id": "Halblang",
+        "title": "Halblang",
+        "original": "Halblang_de.txt",
+        "en": "Halblang_en.txt"
+      },
+      {
+        "id": "Haerz_isch_Trumpf_lyrics",
+        "title": "Härz isch Trumpf",
+        "original": "Haerz_isch_Trumpf_lyrics_de.txt",
+        "en": "Haerz_isch_Trumpf_lyrics_en.txt"
+      },
+      {
+        "id": "Heb_de_Schlitte",
+        "title": "Heb de Schlitte",
+        "original": "Heb_de_Schlitte_de.txt",
+        "en": "Heb_de_Schlitte_en.txt"
+      },
+      {
+        "id": "I_Hans",
+        "title": "I Hans",
+        "original": "I_Hans_de.txt",
+        "en": "I_Hans_en.txt"
+      },
+      {
+        "id": "Immerhin",
+        "title": "Immerhin",
+        "original": "Immerhin_de.txt",
+        "en": "Immerhin_en.txt"
+      },
+      {
+        "id": "Kafi_Schnaps",
+        "title": "Kafi Schnaps",
+        "original": "Kafi_Schnaps_de.txt",
+        "en": "Kafi_Schnaps_en.txt"
+      },
+      {
+        "id": "Knapp_denaebe",
+        "title": "Knapp denäbe",
+        "original": "Knapp_denaebe_de.txt",
+        "en": "Knapp_denaebe_en.txt"
+      },
+      {
+        "id": "Liebi.docs",
+        "title": "Liebi",
+        "original": "Liebi.docs_de.txt",
+        "en": "Liebi.docs_en.txt"
+      },
+      {
+        "id": "Logo_hani_mi_lah_gah_lah",
+        "title": "Logo hani mi lah gah lah",
+        "original": "Logo_hani_mi_lah_gah_lah_de.txt",
+        "en": "Logo_hani_mi_lah_gah_lah_en.txt"
+      },
+      {
+        "id": "Maentig",
+        "title": "Mäntig",
+        "original": "Maentig_de.txt",
+        "en": "Maentig_en.txt"
+      },
+      {
+        "id": "Mettmenstetten_lyrics",
+        "title": "Mettmenstetten",
+        "original": "Mettmenstetten_lyrics_de.txt",
+        "en": "Mettmenstetten_lyrics_en.txt"
+      },
+      {
+        "id": "Mini_Fruendin_die_isch_schoen",
+        "title": "Mini Fründin, die isch schön",
+        "original": "Mini_Fruendin_die_isch_schoen_de.txt",
+        "en": "Mini_Fruendin_die_isch_schoen_en.txt"
+      },
+      {
+        "id": "Mit_mir",
+        "title": "Mit mir",
+        "original": "Mit_mir_de.txt",
+        "en": "Mit_mir_en.txt"
+      },
+      {
+        "id": "Muesch_gspueuere",
+        "title": "Muesch gspüüre",
+        "original": "Muesch_gspueuere_de.txt",
+        "en": "Muesch_gspueuere_en.txt"
+      },
+      {
+        "id": "Nidsi_oder_obsi",
+        "title": "Nidsi oder obsi",
+        "original": "Nidsi_oder_obsi_de.txt",
+        "en": "Nidsi_oder_obsi_en.txt"
+      },
+      {
+        "id": "Obae_Ohni",
+        "title": "Obä Ohni",
+        "original": "Obae_Ohni_de.txt",
+        "en": "Obae_Ohni_en.txt"
+      },
+      {
+        "id": "Petra_Sturzenegger",
+        "title": "Petra Sturzenegger",
+        "original": "Petra_Sturzenegger_de.txt",
+        "en": "Petra_Sturzenegger_en.txt"
+      },
+      {
+        "id": "Richi",
+        "title": "Richi",
+        "original": "Richi_de.txt",
+        "en": "Richi_en.txt"
+      },
+      {
+        "id": "Rot_wiis_im_Quadrat",
+        "title": "Rot wiis im Quadrat",
+        "original": "Rot_wiis_im_Quadrat_de.txt",
+        "en": "Rot_wiis_im_Quadrat_en.txt"
+      },
+      {
+        "id": "Samichlaus",
+        "title": "Samichlaus",
+        "original": "Samichlaus_de.txt",
+        "en": "Samichlaus_en.txt"
+      },
+      {
+        "id": "Schoen_isch_es_gsi",
+        "title": "Schön isch es gsi",
+        "original": "Schoen_isch_es_gsi_de.txt",
+        "en": "Schoen_isch_es_gsi_en.txt"
+      },
+      {
+        "id": "So_eini_wie_du",
+        "title": "So eini wie du",
+        "original": "So_eini_wie_du_de.txt",
+        "en": "So_eini_wie_du_en.txt"
+      },
+      {
+        "id": "So_lang_wie_breit",
+        "title": "So lang wie breit",
+        "original": "So_lang_wie_breit_de.txt",
+        "en": "So_lang_wie_breit_en.txt"
+      },
+      {
+        "id": "So_wie_sie",
+        "title": "So wie sie",
+        "original": "So_wie_sie_de.txt",
+        "en": "So_wie_sie_en.txt"
+      },
+      {
+        "id": "Spaghetti_Bolognaise",
+        "title": "Spaghetti Bolognaise",
+        "original": "Spaghetti_Bolognaise_de.txt",
+        "en": "Spaghetti_Bolognaise_en.txt"
+      },
+      {
+        "id": "Staernschnuppe",
+        "title": "Stärnschnuppe",
+        "original": "Staernschnuppe_de.txt",
+        "en": "Staernschnuppe_en.txt"
+      },
+      {
+        "id": "Suessi_Himbeeri",
+        "title": "Süessi Himbeeri",
+        "original": "Suessi_Himbeeri_de.txt",
+        "en": "Suessi_Himbeeri_en.txt"
+      },
+      {
+        "id": "Sunneblueme",
+        "title": "Sunneblueme",
+        "original": "Sunneblueme_de.txt",
+        "en": "Sunneblueme_en.txt"
+      },
+      {
+        "id": "Tenero",
+        "title": "Tenero",
+        "original": "Tenero_de.txt",
+        "en": "Tenero_en.txt"
+      },
+      {
+        "id": "Ursula",
+        "title": "Ursula",
+        "original": "Ursula_de.txt",
+        "en": "Ursula_en.txt"
+      },
+      {
+        "id": "Usgraechnet_Du",
+        "title": "Usgrächnet Du",
+        "original": "Usgraechnet_Du_de.txt",
+        "en": "Usgraechnet_Du_en.txt"
+      },
+      {
+        "id": "Verloh_und_ledig",
+        "title": "Verloh und ledig",
+        "original": "Verloh_und_ledig_de.txt",
+        "en": "Verloh_und_ledig_en.txt"
+      },
+      {
+        "id": "Vollmond",
+        "title": "Vollmond",
+        "original": "Vollmond_de.txt",
+        "en": "Vollmond_en.txt"
+      },
+      {
+        "id": "Willisau",
+        "title": "Willisau",
+        "original": "Willisau_de.txt",
+        "en": "Willisau_en.txt"
+      },
+      {
+        "id": "Wotsch_du_mit_mir_gah",
+        "title": "Wotsch du mit mir gah",
+        "original": "Wotsch_du_mit_mir_gah_de.txt",
+        "en": "Wotsch_du_mit_mir_gah_en.txt"
+      },
+      {
+        "id": "Zumikon",
+        "title": "Zumikon",
+        "original": "Zumikon_de.txt",
+        "en": "Zumikon_en.txt"
+      },
+      {
+        "id": "Zwei_linggi_Bei",
+        "title": "Zwei linggi Bei",
+        "original": "Zwei_linggi_Bei_de.txt",
+        "en": "Zwei_linggi_Bei_en.txt"
+      },
+      {
+        "id": "Zwei_Spure",
+        "title": "Zwei Spure",
+        "original": "Zwei_Spure_de.txt",
+        "en": "Zwei_Spure_en.txt"
+      }
+    ]
+  },
+  {
+    "id": "lo-leduc",
+    "name": "Lo & Leduc",
+    "language": "Schwiizerdütsch",
+    "lang": "gsw",
+    "songs": []
+  },
+  {
+    "id": "gims",
+    "name": "Gims",
+    "language": "Français",
+    "lang": "fr",
+    "songs": []
+  }
+]
