@@ -342,7 +342,14 @@
     "name": "Lo & Leduc",
     "language": "Schwiizerdütsch",
     "lang": "gsw",
-    "songs": []
+    "songs": [
+      {
+        "id": "im_erschte_Tram",
+        "title": "Im erschte Tram",
+        "original": "im_erschte_Tram_de.txt",
+        "en": "im_erschte_Tram_en.txt"
+      }
+    ]
   },
   {
     "id": "gims",
